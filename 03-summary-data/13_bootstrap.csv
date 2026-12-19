@@ -1,0 +1,3 @@
+League,Female_minus_Male_mean_words,Bootstrap_95pct_lower,Bootstrap_95pct_upper,Male_unique_questions,Female_unique_questions
+College,0.83,-0.35,1.99,6101,4579
+Pro,8.22,5.38,11.17,3314,405
